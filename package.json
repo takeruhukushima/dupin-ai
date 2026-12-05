@@ -1,0 +1,15 @@
+{
+	"name": "dupin-ai",
+	"version": "0.1.0",
+	"description": "Send a prompt to ChatGPT, Claude, Gemini, or Muse from Dupin. No API key.",
+	"private": true,
+	"type": "module",
+	"keywords": ["dupin-extension", "ai", "chatgpt", "claude", "gemini", "muse"],
+	"dupin": {
+		"title": "AI",
+		"keyword": "ai",
+		"icon": "sf:sparkles",
+		"main": "src/main.ts",
+		"emptyQuery": true
+	}
+}

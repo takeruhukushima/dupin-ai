@@ -1,0 +1,97 @@
+{
+	"fixture": 1,
+	"description": "Spaces, a tab, #, /, ? and & are percent-encoded and never split the URL. (Dupin queries are one line, so a line break can't reach search.)",
+	"environment": {
+		"now": "2026-01-01T09:00:00Z",
+		"seed": 1,
+		"locale": "en-GB",
+		"timeZone": "UTC",
+		"theme": "dark",
+		"window": {
+			"width": 680,
+			"scale": 2
+		}
+	},
+	"steps": [
+		{
+			"query": "a  b\tc #tag /path ?x=1&y=2",
+			"expect": {
+				"rows": [
+					{
+						"actions": [
+							{
+								"title": "Open URL",
+								"url": "https://chatgpt.com/?q=a%20%20b%09c%20%23tag%20%2Fpath%20%3Fx%3D1%26y%3D2"
+							},
+							{
+								"copy": "a  b\tc #tag /path ?x=1&y=2",
+								"title": "Copy Prompt"
+							},
+							{
+								"title": "Open ChatGPT",
+								"url": "https://chatgpt.com/"
+							}
+						],
+						"icon": "sf:bubble.left.and.bubble.right",
+						"id": "chatgpt",
+						"subtitle": "Open in ChatGPT with this prompt",
+						"title": "Ask ChatGPT: a b c #tag /path ?x=1&y=2"
+					},
+					{
+						"actions": [
+							{
+								"title": "Open URL",
+								"url": "https://claude.ai/new?q=a%20%20b%09c%20%23tag%20%2Fpath%20%3Fx%3D1%26y%3D2"
+							},
+							{
+								"copy": "a  b\tc #tag /path ?x=1&y=2",
+								"title": "Copy Prompt"
+							},
+							{
+								"title": "Open Claude",
+								"url": "https://claude.ai/new"
+							}
+						],
+						"icon": "sf:sparkle",
+						"id": "claude",
+						"subtitle": "Open in Claude with this prompt",
+						"title": "Ask Claude: a b c #tag /path ?x=1&y=2"
+					},
+					{
+						"actions": [
+							{
+								"title": "Open URL",
+								"url": "https://gemini.google.com/app"
+							},
+							{
+								"copy": "a  b\tc #tag /path ?x=1&y=2",
+								"title": "Copy Prompt"
+							}
+						],
+						"icon": "sf:sparkles",
+						"id": "gemini",
+						"subtitle": "⌘Enter copies the prompt, then Enter opens Gemini · paste with ⌘V",
+						"title": "Ask Gemini: a b c #tag /path ?x=1&y=2"
+					},
+					{
+						"actions": [
+							{
+								"title": "Open URL",
+								"url": "https://muse.ai/"
+							},
+							{
+								"copy": "a  b\tc #tag /path ?x=1&y=2",
+								"title": "Copy Prompt"
+							}
+						],
+						"icon": "sf:wand.and.stars",
+						"id": "muse",
+						"subtitle": "⌘Enter copies the prompt, then Enter opens Muse · paste with ⌘V",
+						"title": "Ask Muse: a b c #tag /path ?x=1&y=2"
+					}
+				],
+				"selected": 0
+			}
+		}
+	]
+}

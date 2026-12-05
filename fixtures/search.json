@@ -1,0 +1,161 @@
+{
+	"fixture": 1,
+	"description": "Empty query lists the four sites' home pages; an English prompt opens ChatGPT pre-filled.",
+	"environment": {
+		"now": "2026-01-01T09:00:00Z",
+		"seed": 1,
+		"locale": "en-GB",
+		"timeZone": "UTC",
+		"theme": "dark",
+		"window": {
+			"width": 680,
+			"scale": 2
+		}
+	},
+	"steps": [
+		{
+			"query": "",
+			"expect": {
+				"rows": [
+					{
+						"actions": [
+							{
+								"title": "Open URL",
+								"url": "https://chatgpt.com/"
+							}
+						],
+						"icon": "sf:bubble.left.and.bubble.right",
+						"id": "chatgpt",
+						"subtitle": "Open ChatGPT",
+						"title": "ChatGPT"
+					},
+					{
+						"actions": [
+							{
+								"title": "Open URL",
+								"url": "https://claude.ai/new"
+							}
+						],
+						"icon": "sf:sparkle",
+						"id": "claude",
+						"subtitle": "Open Claude",
+						"title": "Claude"
+					},
+					{
+						"actions": [
+							{
+								"title": "Open URL",
+								"url": "https://gemini.google.com/app"
+							}
+						],
+						"icon": "sf:sparkles",
+						"id": "gemini",
+						"subtitle": "Open Gemini",
+						"title": "Gemini"
+					},
+					{
+						"actions": [
+							{
+								"title": "Open URL",
+								"url": "https://muse.ai/"
+							}
+						],
+						"icon": "sf:wand.and.stars",
+						"id": "muse",
+						"subtitle": "Open Muse",
+						"title": "Muse"
+					}
+				],
+				"selected": 0
+			}
+		},
+		{
+			"query": "  hello world  ",
+			"expect": {
+				"rows": [
+					{
+						"actions": [
+							{
+								"title": "Open URL",
+								"url": "https://chatgpt.com/?q=hello%20world"
+							},
+							{
+								"copy": "hello world",
+								"title": "Copy Prompt"
+							},
+							{
+								"title": "Open ChatGPT",
+								"url": "https://chatgpt.com/"
+							}
+						],
+						"icon": "sf:bubble.left.and.bubble.right",
+						"id": "chatgpt",
+						"subtitle": "Open in ChatGPT with this prompt",
+						"title": "Ask ChatGPT: hello world"
+					},
+					{
+						"actions": [
+							{
+								"title": "Open URL",
+								"url": "https://claude.ai/new?q=hello%20world"
+							},
+							{
+								"copy": "hello world",
+								"title": "Copy Prompt"
+							},
+							{
+								"title": "Open Claude",
+								"url": "https://claude.ai/new"
+							}
+						],
+						"icon": "sf:sparkle",
+						"id": "claude",
+						"subtitle": "Open in Claude with this prompt",
+						"title": "Ask Claude: hello world"
+					},
+					{
+						"actions": [
+							{
+								"title": "Open URL",
+								"url": "https://gemini.google.com/app"
+							},
+							{
+								"copy": "hello world",
+								"title": "Copy Prompt"
+							}
+						],
+						"icon": "sf:sparkles",
+						"id": "gemini",
+						"subtitle": "⌘Enter copies the prompt, then Enter opens Gemini · paste with ⌘V",
+						"title": "Ask Gemini: hello world"
+					},
+					{
+						"actions": [
+							{
+								"title": "Open URL",
+								"url": "https://muse.ai/"
+							},
+							{
+								"copy": "hello world",
+								"title": "Copy Prompt"
+							}
+						],
+						"icon": "sf:wand.and.stars",
+						"id": "muse",
+						"subtitle": "⌘Enter copies the prompt, then Enter opens Muse · paste with ⌘V",
+						"title": "Ask Muse: hello world"
+					}
+				],
+				"selected": 0
+			}
+		},
+		{
+			"activate": "Copy Prompt",
+			"expect": {
+				"effect": {
+					"copy": "hello world"
+				}
+			}
+		}
+	]
+}
